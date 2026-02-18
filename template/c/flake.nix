@@ -27,7 +27,7 @@
             
 
             gnuplot
-            diffuils
+            diffutils
             shellcheck
             doxygen
           ] ++ commonLibs;
