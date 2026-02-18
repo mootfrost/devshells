@@ -20,6 +20,16 @@
             gcc
             gdb
             cmake
+            clang
+	    gdb
+	    valgrind
+            clang-tools
+            
+
+            gnuplot
+            diffuils
+            shellcheck
+            doxygen
           ] ++ commonLibs;
         };
         };
