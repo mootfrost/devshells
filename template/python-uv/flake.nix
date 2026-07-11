@@ -24,9 +24,6 @@
 
         mkPythonShell = python: pkgs.mkShell {
           buildInputs = [ pkgs.uv python ] ++ commonLibs;
-          shellHook = ''
-            echo "uv + ${python.pname} ${python.version} ready"
-          '';
         };
 
       in {
